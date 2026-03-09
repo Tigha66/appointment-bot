@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --secondary: #1e40af;
+      --accent: #10b981;
+    }
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 100px 0;
+    }
+    .feature-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--primary);
+      color: white;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+    .pricing-card.popular {
+      border: 3px solid var(--primary);
+      transform: scale(1.05);
+    }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .cta-button {
+      background: var(--accent);
+      color: white;
+      padding: 15px 40px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .cta-button:hover {
+      transform: scale(1.05);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="/">
+        <i class="fas fa-calendar-check me-2"></i>Appointment Bot
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="/pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="/demo">Demo</a></li>
+          <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+          <li class="nav-item ms-3">
+            <a class="btn btn-primary" href="/signup">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container text-center">
+      <h1 class="display-3 fw-bold mb-4">Automated Appointment Booking & Lead Nurturing</h1>
+      <p class="lead mb-5">The all-in-one bot for service professionals. Qualify leads, book appointments, and send reminders - automatically.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="/signup" class="cta-button">Start Free Trial</a>
+        <a href="/demo" class="btn btn-outline-light btn-lg">Watch Demo</a>
+      </div>
+      <p class="mt-3 opacity-75">No credit card required • 14-day free trial</p>
+    </div>
+  </section>
+
+  <!-- Features Preview -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Everything You Need to Automate Bookings</h2>
+        <p class="text-muted">Powerful features to save time and convert more leads</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="text-center p-4">
+            <div class="feature-icon mx-auto mb-3">
+              <i class="fas fa-robot"></i>
+            </div>
+            <h5>Smart Lead Qualification</h5>
+            <p class="text-muted">Automatically qualify leads with intelligent conversation flows</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="text-center p-4">
+            <div class="feature-icon mx-auto mb-3">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h5>Easy Scheduling</h5>
+            <p class="text-muted">Let customers book available slots directly</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="text-center p-4">
+            <div class="feature-icon mx-auto mb-3">
+              <i class="fas fa-bell"></i>
+            </div>
+            <h5>Automated Reminders</h5>
+            <p class="text-muted">Send reminders via WhatsApp, SMS, or Telegram</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Multi-Channel Support</h2>
+        <p class="text-muted">Connect with customers on their preferred platform</p>
+      </div>
+      <div class="row justify-content-center g-4">
+        <div class="col-6 col-md-2">
+          <div class="text-center p-3">
+            <i class="fab fa-whatsapp fs-1 text-success"></i>
+            <p class="mt-2 mb-0">WhatsApp</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <div class="text-center p-3">
+            <i class="fab fa-telegram fs-1 text-info"></i>
+            <p class="mt-2 mb-0">Telegram</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <div class="text-center p-3">
+            <i class="fas fa-sms fs-1 text-primary"></i>
+            <p class="mt-2 mb-0">SMS</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <div class="text-center p-3">
+            <i class="fab fa-instagram fs-1 text-danger"></i>
+            <p class="mt-2 mb-0">Instagram</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Ready to Automate Your Bookings?</h2>
+      <p class="text-muted mb-4">Join hundreds of businesses already using Appointment Bot</p>
+      <a href="/signup" class="cta-button">Get Started Free</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5><i class="fas fa-calendar-check me-2"></i>Appointment Bot</h5>
+          <p class="text-muted">Automated booking for modern businesses</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="/features" class="text-muted me-3">Features</a>
+          <a href="/pricing" class="text-muted me-3">Pricing</a>
+          <a href="/contact" class="text-muted">Contact</a>
+        </div>
+      </div>
+      <hr class="my-4">
+      <p class="text-muted text-center mb-0">&copy; 2026 Appointment Bot. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
